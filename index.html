@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHAHERAZZAD | 2026 E-Football</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;900&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="entrance-gate">
+    <div class="gate-content">
+        <h1 class="glitch-title">SHAHERAZZAD</h1>
+        <p class="cyber-status">PROTOCOL: E-FOOTBALL 2026</p>
+        <button id="init-btn" class="btn-primary">INITIALIZE SYSTEMS</button>
+        <p class="tap-hint">CLICK TO SYNC AUDIO & INTERFACE</p>
+    </div>
+</div>
+
+<audio id="bg-music" loop>
+    <source src="track.mp3" type="audio/mpeg">
+</audio>
+
+<div class="zelij-overlay"></div>
+
+<header class="main-header">
+    <nav class="container">
+        <div class="logo-area">
+            <img src="logo.png.jpg" alt="Logo" class="nav-logo">
+            <span class="brand-name">SHAHERAZZAD E-Football </span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#registration">REGISTER</a></li>
+            <li><a href="#standings">RANKING</a></li>
+            <li><a href="#media">MEDIA</a></li>
+            <li><a href="#partners">PARTNERS</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1 class="main-title">STREETS TO<br><span>WORLD STAGE</span></h1>
+            <p class="tagline">20 COMPETITORS. 1 ARENA. ONLY 1 CHAMPION.</p>
+            
+            <div class="previous-winner"></div>
+                <div class="winner-box">
+                    <div class="winner-img-frame">
+                        <img src="champion.jpg" alt="Champion" class="winner-img">
+                    </div>
+                    <div class="winner-text">
+                        <p class="label">CURRENT KING</p>
+                        <h3>YASSINE_PRO</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card glass"><h3>20</h3><p>SLOTS</p></div>
+                <div class="stat-card glass"><h3>100 Dh</h3><p>ENTRY</p></div>
+                <div class="stat-card glass"><h3>GLORY</h3><p>AWAITS</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="registration" class="container">
+        <h2 class="section-title">SECURE <span>ACCESS</span></h2>
+        <div id="reg-status-container" class="form-card glass">
+            <form id="regForm">
+                <div class="input-row">
+                    <input type="text" id="p_firstName" placeholder="First Name" required>
+                    <input type="text" id="p_lastName" placeholder="Last Name" required>
+                </div>
+                <input type="email" id="p_email" placeholder="Email" required>
+                <input type="text" id="p_konamiID" placeholder="Konami ID" required>
+                <input type="tel" id="p_phone" placeholder="WhatsApp (e.g. 06...)" required>
+                <div class="rules-check">
+                    <input type="checkbox" id="rulesAccept" required>
+                    <label for="rulesAccept">I ACCEPT THE <a href="javascript:void(0)" onclick="openRules()">PROTOCOLS</a></label>
+                </div>
+                <button type="submit" class="btn-primary">DEPLOY REGISTRATION</button>
+            </form>
+
+            <div id="thank-you-content" style="display:none; text-align: center;">
+                <img src="si.brahim.png" alt="Success" style="width: 100%; max-width: 400px; border-radius: 15px; margin-bottom: 20px;">
+                <h3 style="color: var(--neon-lime); font-family: 'Orbitron';">TRANSMISSION RECEIVED</h3>
+                <p>Check your WhatsApp. The Admin will verify your payment shortly.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="standings" class="container">
+        <h2 class="section-title">GLOBAL <span>RANKING</span></h2>
+        <div class="iframe-wrapper glass">
+            <iframe src="https://docs.google.com/spreadsheets/d/e/YOUR_ID/pubhtml?widget=true&amp;headers=false"></iframe>
+        </div>
+    </section>
+
+    <section id="media" class="container">
+        <h2 class="section-title">MEDIA <span>VAULT</span></h2>
+        <div class="media-grid">
+            <div class="media-card glass">
+                <div class="placeholder-icon">🎬</div>
+                <span>LATEST HIGHLIGHTS</span>
+            </div>
+            <div class="media-card glass">
+                <div class="placeholder-icon">🏆</div>
+                <span>PLAYER OF THE WEEK</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="partners" class="container">
+        <h2 class="section-title">ALLIED <span>BRANDS</span></h2>
+        <div class="partners-grid">
+            <div class="partner-box glass"><img src="hbpartner.png" alt="P1"></div>
+            <div class="partner-box glass"><img src="partner 2.jpg" alt="P2"></div>
+            <div class="partner-box glass"><img src="IMG_8499.png" alt="P3"></div>
+        </div>
+    </section>
+</main>
+
+<div id="rulesModal" class="modal">
+    <div class="modal-content glass">
+        <span class="close-btn" onclick="closeRules()">&times;</span>
+        <h2 style="color: var(--neon-lime); font-family: 'Orbitron'; margin-bottom: 20px;">PROTOCOLS</h2>
+       <h3>1. Settings & Time</h3>
+            <p>1. Match Settings and Time
+
+If the match settings are not adjusted according to the championship rules, the violating player will be considered to have lost the match.
+• The official match duration is 15 minutes, with settings set to Excellent.
+• The match may be replayed as a friendly match if both players agree.
+
+في حال عدم ضبط إعدادات المباراة وفقًا لما ينص عليه قانون البطولة، يُعتبر اللاعب المخالف خاسرًا في المباراة.
+الوقت الرسمي للمباراة هو 15 دقيقة، ويجب ضبط الإعدادات على وضع Excellent.
+يمكن إعادة المباراة بشكل ودي في حال موافقة الطرفين.</p>
+                 <h3>2. Injuries</h3>
+            <p>If a player suffers an injury to the fingers that prevents them from playing, their matches will be postponed until recovery.
+             • A clear justification and detailed medical explanation must be provided to the tournament management.
+
+            
+في حال تعرّض أحد اللاعبين لإصابة في أصابع اليد تمنعه من اللعب، يتم تأجيل مبارياته إلى حين تعافيه.
+يجب على اللاعب تقديم تبرير واضح وشرح مفصل عن حالته الصحية إلى إدارة البطولة.</p>
+
+            <h3>3. Responsibility for Personal Devices</h3>
+            <p>
+Each competitor is fully responsible for their personal device during the match, including the availability of:
+– A phone charger
+– Internet connection
+– Any other technical issues
+No complaints related to these matters will be accepted.
+
+
+يتحمّل كل متسابق المسؤولية الكاملة عن جهازه الشخصي أثناء المباراة، بما في ذلك:
+– شاحن الهاتف
+– الاتصال بالإنترنت
+– أي أعطال تقنية أخرى
+ولا تُقبل أي شكاوى تتعلق بهذه الأمور.</p>
+            <h3> 4. Match Coordination</h3>
+            <p>
+All players must tag their opponent when scheduling a match in order to confirm attendance and readiness.
+If the opponent does not respond before the scheduled match time, the match will be awarded to the player who tagged.
+A new match time may be scheduled if both players agree.
+
+
+يُطلب من جميع اللاعبين وضع إشارة (Tag) لخصمهم عند تحديد موعد المباراة لإثبات الحضور والجاهزية.
+في حال عدم استجابة الخصم قبل الوقت المحدد، تُحتسب المباراة لصالح اللاعب الذي قام بوضع الإشارة.
+يمكن تحديد موعد جديد للمباراة في حال اتفاق الطرفين.</p>
+         <h3>5. Withdrawal and Rejoining</h3>
+             <p>
+If a competitor withdraws or leaves the group, penalties will be applied if they decide to return.
+These penalties may include a deduction of points from their tournament score or permanent disqualification, as determined by the tournament management.
+
+
+في حال انسحاب أي متسابق أو خروجه من المجموعة، تُطبّق عليه عقوبات في حال قرر العودة.
+قد تشمل هذه العقوبات خصم نقاط من رصيده في البطولة أو الإقصاء النهائي، وذلك حسب ما تراه إدارة البطولة مناسبًا.</p>
+         <h3>6. Disorder and Misconduct Within the Group </h3>
+         <p>Any disorderly or inappropriate behavior within the group is strictly prohibited, including:
+– Sending insulting or threatening messages
+– Posting inappropriate or offensive content
+– Any behavior that negatively affects the friendly atmosphere of the tournament
+
+Penalties:
+– First warning: Official warning
+– Second warning: Deduction of three points
+– Third warning: Permanent disqualification from the tournament
+
+
+يُمنع منعًا باتًا أي شغب أو تصرف مسيء داخل المجموعة، بما في ذلك:
+– إرسال رسائل مسيئة أو تهديدية
+– نشر محتوى غير لائق أو خادش للحياء
+– أي سلوك يؤثر سلبًا على الأجواء الأخوية للبطولة
+
+العقوبات:
+– الإنذار الأول: تنبيه رسمي
+– الإنذار الثاني: خصم ثلاث نقاط
+– الإنذار الثالث: الإقصاء النهائي من البطولة</p>
+<h3>7. Prohibition of Player Substitution</h3>
+ <p>Substituting a competitor with another player is strictly prohibited in the event of withdrawal.
+If a player has special circumstances, they must withdraw immediately.
+The withdrawn player will be considered to have lost all remaining matches.
+
+يُمنع منعًا كليًا استبدال أي متسابق بآخر في حال انسحابه.
+في حال وجود ظروف خاصة لدى المتسابق، يجب عليه الانسحاب مباشرة.
+ويُعتبر المتسابق المنسحب خاسرًا في جميع المباريات المتبقية.</p>
+<h3>8. Championship Objective</h3>
+<p>The objective of the championship is to encourage fair competition, spread happiness, and create a friendly and respectful environment among all participants.
+
+
+هدف البطولة هو تعزيز روح المنافسة الشريفة، نشر الفرح والابتسامة، وخلق أجواء أخوية يسودها الاحترام بين جميع المشاركين.</p>
+<h3> 9. Tournament Suspension</h3>
+<p>In the event of serious conflict or tension between players, the tournament management has the right to temporarily suspend the championship.
+The tournament will resume only after calm is restored and disputes are resolved.
+This measure is intended to ensure a safe and enjoyable competitive environment for everyone.
+
+
+في حال حدوث شغب أو توتر كبير بين اللاعبين، يحق لإدارة البطولة توقيف البطولة بشكل مؤقت.
+لا تُستأنف البطولة إلا بعد عودة الهدوء وتهدئة الأوضاع بين جميع الأطراف.
+ويهدف هذا الإجراء إلى ضمان بيئة رياضية آمنة وممتعة للجميع.</p>
+            </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
